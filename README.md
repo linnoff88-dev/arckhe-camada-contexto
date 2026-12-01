@@ -1,6 +1,6 @@
 # Camada de contexto: o seu negócio num lugar só
 
-[![Camada de contexto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/)
+[![Camada de contexto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -46,4 +46,4 @@ Depois:
 
 ## Licença
 
-MIT. Do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-camada-contexto).
+MIT. Do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/index.html).
