@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">ê°Å¸ââê¯Â¸Â</span> camada-contexto</a>
   <span class="sep">|</span>
@@ -13,7 +41,7 @@
     <a class="sec" href="#video">VêÂ­deo</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/camada-contexto" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-camada-contexto" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -26,10 +54,10 @@
       <p class="lead">Claude, Codex ou o prêÂ³ximo modelo trabalham com o mesmo contexto. Quando sair uma IA melhor, vocêÂª sêÂ³ pluga.</p>
       <div class="cta">
         <a class="btn" href="#guia">Montar a minha camada</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/camada-contexto" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-camada-contexto" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner: camada de contexto ê¢â¬â o seu negêÂ³cio num lugar sêÂ³, que qualquer IA lêÂª"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner: camada de contexto ê¢â¬â o seu negêÂ³cio num lugar sêÂ³, que qualquer IA lêÂª"></figure>
   </div>
 </header>
 
@@ -42,7 +70,7 @@
   <span class="chip">O que êÂ©</span>
   <h2>TrêÂªs camadas, uma sêÂ³ êÂ© sua</h2>
   <p class="sub">Os apps de IA agora trabalham na nuvem deles. êâtimo para ficar ligado o tempo todo; ruim quando o seu contexto fica preso lêÂ¡ dentro.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Os passos: trêÂªs camadas, arquivos e dados, onde guardar, montar, ligar os dois e o teste" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Os passos: trêÂªs camadas, arquivos e dados, onde guardar, montar, ligar os dois e o teste" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸Â¤â Em cima: a IA</h3><p>Onde o trabalho roda: Claude, Codex ou a prêÂ³xima IA. Ela muda; o resto fica.</p></div>
     <div class="card"><h3>ê°Å¸Åâ° No meio: a ponte</h3><p>Git, conector MCP ou API. Cada app precisa da sua prêÂ³pria permissêÂ£o para passar.</p></div>
@@ -54,7 +82,7 @@
   <span class="chip">Guia êÂ· passo a passo</span>
   <h2>A camada em 6 passos</h2>
   <p class="sub">Primeiro clone o kit. Os comandos rodam dentro da pasta dele.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/camada-contexto</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-camada-contexto</span>
 <span class="k">cd</span> camada-contexto</pre>
   <div style="height:30px"></div>
 
@@ -119,8 +147,8 @@
   <h2>Assista êÂ  camada de contexto explicada</h2>
   <p class="sub">O explicativo completo com as ilustraêÂ§êÂµes e as telas animadas, e o reel curto para mandar a quem precisa.</p>
   <div class="vid">
-    <div><video controls preload="none" poster="assets/poster.jpg" src="https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4"></video><p>VêÂ­deo completo (16:9)</p></div>
-    <div class="reel"><video controls preload="none" poster="assets/poster-reel.jpg" src="https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4"></video><p>Reel (9:16)</p></div>
+    <div><video controls preload="none" poster="assets/poster.jpg" src="https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4"></video><p>VêÂ­deo completo (16:9)</p></div>
+    <div class="reel"><video controls preload="none" poster="assets/poster-reel.jpg" src="https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4"></video><p>Reel (9:16)</p></div>
   </div>
 </div></section>
 
@@ -139,7 +167,7 @@
   <div class="wrap">
     <div class="pill">GitHub</div><div class="pill">Claude</div><div class="pill">Codex</div>
     <p style="margin-top:18px">camada-contexto êÂ· kit grêÂ¡tis êÂ·
-      <a href="https://github.com/linnoff88-dev/camada-contexto">linnoff88-dev/camada-contexto</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-camada-contexto">linnoff88-dev/camada-contexto</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

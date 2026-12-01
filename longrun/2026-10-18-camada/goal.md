@@ -13,11 +13,11 @@ explicavideo v2 PT 16:9 (modo aula, ilustraêÂ§êÂµes prêÂ³prias + 
 ## CritêÂ©rios de pronto (verificêÂ¡veis)
 
 **FunêÂ§êÂ£o**
-- [ ] `ls ~/projetos/output/explica-camada-contexto/v2/final/*-pt.mp4` ê¢â â existe; duraêÂ§êÂ£o 150ê¢â¬â300 s
+- [ ] `ls ~/projetos/output/explica-arckhe-camada-contexto/v2/final/*-pt.mp4` ê¢â â existe; duraêÂ§êÂ£o 150ê¢â¬â300 s
 - [ ] `build_block.py 1 --strict` ê¢â â 0 warnings; `validar_visual.py` ê¢â â OK
 - [ ] frame 0 mostra a capa do ganho com texto legêÂ­vel (recorte 3êâ)
 - [ ] `ls ~/projetos/reel7etapas/edicoes/*camada-contexto*/build/video.mp4` ê¢â â existe; validar ê¢â â aprovado
-- [ ] `curl -sI https://linnoff88-dev.github.io/ (e `/guia/en/`, `/guia/es/`) ê¢â â 200
+- [ ] `curl -sI https://linnoff88-dev.github.io/arckhe-camada-contexto/ (e `/guia/en/`, `/guia/es/`) ê¢â â 200
 - [ ] YouTube lives4: 2 ids (16:9 + reel) gravados em progress.md; links ao ARCKHêytbot com o canal
 - [ ] portal: `grep -n camada-contexto ~/projetos/portal/src/...` ê¢â â card do projeto + 2 vêÂ­deos; push no origin
 - [ ] Telegram ARCKHê.DEV: id do têÂ³pico em progress.md + entrada no MENU

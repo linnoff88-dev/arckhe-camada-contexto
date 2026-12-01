@@ -1,6 +1,6 @@
 # Context layer: your business in one place
 
-[![Context layer](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Context layer](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,13 +10,13 @@ This is a free kit for keeping your business context (what you do, your voice, y
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 ## ðŸŽ¬ Videos
 
-- Explainer 16:9: https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4
-- Reel 9:16: https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4
-- Players in the guide: https://linnoff88-dev.github.io/
+- Explainer 16:9: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4
+- Reel 9:16: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4
+- Players in the guide: https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 ## The three layers
 
@@ -31,7 +31,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
 ## How to use
 
 ```bash
-git clone https://github.com/linnoff88-dev/camada-contexto
+git clone https://github.com/linnoff88-dev/arckhe-camada-contexto
 cd camada-contexto
 scripts/iniciar.sh ~/minha-empresa-contexto              # creates AGENTS.md, CLAUDE.md, contexto/ and entregas/
 python3 scripts/checar_contexto.py ~/minha-empresa-contexto   # blocks passwords, databases, and spreadsheets

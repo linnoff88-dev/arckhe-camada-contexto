@@ -1,6 +1,6 @@
 # Capa de contexto: tu negocio en un solo lugar
 
-[![Capa de contexto](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Capa de contexto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ Este es un kit gratuito para guardar el contexto de tu negocio (qué haces, tu v
 
 ## �Y"- Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 ## �YZ� Videos
 
-- Video explicativo 16:9: https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4
-- Reel 9:16: https://github.com/linnoff88-dev/camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4
-- Reproductores en la guía: https://linnoff88-dev.github.io/
+- Video explicativo 16:9: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4
+- Reel 9:16: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4
+- Reproductores en la guía: https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 ## Las tres capas
 
@@ -31,7 +31,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 ## Cómo usar
 
 ```bash
-git clone https://github.com/linnoff88-dev/camada-contexto
+git clone https://github.com/linnoff88-dev/arckhe-camada-contexto
 cd camada-contexto
 scripts/iniciar.sh ~/minha-empresa-contexto              # crea AGENTS.md, CLAUDE.md, contexto/ y entregas/
 python3 scripts/checar_contexto.py ~/minha-empresa-contexto   # bloquea contraseñas, bases de datos y hojas de cálculo
