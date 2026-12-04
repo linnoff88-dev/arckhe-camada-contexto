@@ -1,4 +1,4 @@
 # Decisões
 
-| data | decisêo | motivo |
+| data | decisão | motivo |
 |---|---|---|

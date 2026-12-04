@@ -1,6 +1,6 @@
 # O público
 
-- Quem é: <idade, profissêo, momento>
+- Quem é: <idade, profissão, momento>
 - O que quer: <resultado>
-- O que trava: <medo, objeçêo>
+- O que trava: <medo, objeção>
 - Onde está: <canais>
