@@ -1,6 +1,6 @@
 # Capa de contexto: tu negocio en un solo lugar
 
-[![Capa de contexto](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
+[![Capa de contexto](https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 **�Y?��Y?� [Português](README.md) · �Y?��Y?� [English](README.en.md) · �Y?��Y?� [Español](README.es.md)**
 
@@ -39,10 +39,10 @@ tests/run.sh                                              # testa o kit
 ```
 
 Después:
-1. Crea un repositorio **privado** en GitHub y sube la carpeta (o usa [`prompts/copiar-contexto.md`](../traducoes/es/prompts/copiar-contexto.md)).
-2. Conecta GitHub en Claude y ChatGPT/Codex y pega el mismo bloque: [`instrucoes/bloco-projeto.md`](../traducoes/es/instrucoes/bloco-projeto.md).
-3. Haz la prueba de los dos agentes: [`prompts/teste-dois-agentes.md`](../traducoes/es/prompts/teste-dois-agentes.md).
-4. Saca la memoria de las apps: [`prompts/memoria-para-arquivos.md`](../traducoes/es/prompts/memoria-para-arquivos.md).
+1. Crea un repositorio **privado** en GitHub y sube la carpeta (o usa [`prompts/copiar-contexto.md`](https://linnoff88-dev.github.io/arckhe-camada-contexto/traducoes/es/prompts/copiar-contexto.md)).
+2. Conecta GitHub en Claude y ChatGPT/Codex y pega el mismo bloque: [`instrucoes/bloco-projeto.md`](https://linnoff88-dev.github.io/arckhe-camada-contexto/traducoes/es/instrucoes/bloco-projeto.md).
+3. Haz la prueba de los dos agentes: [`prompts/teste-dois-agentes.md`](https://linnoff88-dev.github.io/arckhe-camada-contexto/traducoes/es/prompts/teste-dois-agentes.md).
+4. Saca la memoria de las apps: [`prompts/memoria-para-arquivos.md`](https://linnoff88-dev.github.io/arckhe-camada-contexto/traducoes/es/prompts/memoria-para-arquivos.md).
 
 ## Licencia
 

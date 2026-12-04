@@ -1,6 +1,6 @@
 # Context layer: your business in one place
 
-[![Context layer](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
+[![Context layer](https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/)](https://linnoff88-dev.github.io/arckhe-camada-contexto/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
