@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 - Explicativo 16:9: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-16x9.mp4
 - Reel 9:16: https://github.com/linnoff88-dev/arckhe-camada-contexto/releases/download/video-v1.0.0/camada-contexto-reel.mp4
-- Players no guia: https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/#video
+- Players no guia: https://linnoff88-dev.github.io/arckhe-camada-contexto/guia/#video/
 
 ## As três camadas
 
