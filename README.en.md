@@ -46,4 +46,4 @@ Then:
 
 ## License
 
-MIT. From [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
+MIT. From [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-camada-contexto/arckhe-ai/).
